@@ -82,12 +82,14 @@ Senior
 
 Key Findings:
 
-Age Group |Survival Rate
-Child	|58.0%
-Teenager	|42.9%
-Young Adult	|35.3%
-Adult	|40.0%
-Senior	|22.7%
+
+| Age Group | Survival Rate |
+|-----------|--------------|
+| Child | 58.0% |
+| Teenager | 42.9% |
+| Young Adult | 35.3% |
+| Adult | 40.0% |
+| Senior | 22.7% |
 
 Insights:
 
@@ -98,10 +100,11 @@ Survival Rate by Passenger Class
 
 Key Findings:
 
-Passenger Class	|Survival Rate
-1st Class	|63.0%
-2nd Class	|47.3%
-3rd Class	|24.2%
+|Passenger Class|Survival Rate|
+|-----------|---------|
+|1st Class	|63.0%|
+|2nd Class	|47.3%|
+|3rd Class	|24.2%|
 
 Insights:
 
